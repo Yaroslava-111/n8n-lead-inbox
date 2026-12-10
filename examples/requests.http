@@ -1,0 +1,44 @@
+# Для REST-клиента, который поддерживает файлы .http.
+# Выполняйте один запрос за раз.
+# Перед тестовым вызовом включите прослушивание соответствующего Webhook.
+# Повтор номера в пределах 15 минут может остановиться как дубль.
+
+### Лендинг — рабочий вход
+POST http://localhost:5678/webhook/landing-form
+Content-Type: application/json; charset=utf-8
+
+{
+  "name": "Анна Лебедева",
+  "phone": "+79990000101",
+  "email": "anna@example.com"
+}
+
+### Квиз — рабочий вход
+POST http://localhost:5678/webhook/quiz-form
+Content-Type: application/json; charset=utf-8
+
+{
+  "q1_name": "Михаил Орлов",
+  "q1_phone": "+79990000102",
+  "q3_email": "mikhail@example.com"
+}
+
+### Лендинг — тестовый вход
+POST http://localhost:5678/webhook-test/landing-form
+Content-Type: application/json; charset=utf-8
+
+{
+  "name": "Анна Лебедева",
+  "phone": "+79990000101",
+  "email": "anna@example.com"
+}
+
+### Квиз — тестовый вход
+POST http://localhost:5678/webhook-test/quiz-form
+Content-Type: application/json; charset=utf-8
+
+{
+  "q1_name": "Михаил Орлов",
+  "q1_phone": "+79990000102",
+  "q3_email": "mikhail@example.com"
+}

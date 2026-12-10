@@ -1,0 +1,62 @@
+[
+  {
+    "source": "2026-12-09_14-33-08.webp",
+    "file": "docs/assets/screenshots/01-main-workflow.webp",
+    "purpose": "Схема основного workflow",
+    "processing": "Оригинал без ретуши и изменения содержимого"
+  },
+  {
+    "source": "2026-12-09_14-34-00.webp",
+    "file": "docs/assets/screenshots/02-lead-processing.webp",
+    "purpose": "Субпроцесс обработки лида",
+    "processing": "Оригинал без ретуши и изменения содержимого"
+  },
+  {
+    "source": "2026-12-09_14-47-06.webp",
+    "file": "docs/assets/screenshots/03-nocodb-records.webp",
+    "purpose": "Таблица с заполненными phone_key",
+    "processing": "Оригинал без ретуши и изменения содержимого"
+  },
+  {
+    "source": "2026-12-09_14-39-17.webp",
+    "file": "docs/assets/screenshots/04-telegram-messages.webp",
+    "purpose": "Примеры полученных сообщений",
+    "processing": "Оригинал без ретуши и изменения содержимого"
+  },
+  {
+    "source": "2026-12-09_14-42-24.webp",
+    "file": "docs/assets/screenshots/05-duplicate-stopped.webp",
+    "purpose": "Повтор пропущен до записи в CRM",
+    "processing": "Оригинал без ретуши и изменения содержимого"
+  },
+  {
+    "source": "2026-12-09_15-30-20.webp",
+    "file": "docs/assets/screenshots/06-error-handler.webp",
+    "purpose": "Error Trigger и отправка почты",
+    "processing": "Оригинал без ретуши и изменения содержимого"
+  },
+  {
+    "source": "2026-12-09_15-17-18.webp",
+    "file": "docs/assets/screenshots/07-crm-failure.webp",
+    "purpose": "Пример выполнения с ошибкой CRM",
+    "processing": "Оригинал без ретуши и изменения содержимого"
+  },
+  {
+    "source": "2026-12-09_15-19-39.webp",
+    "file": "docs/assets/screenshots/08-error-email.webp",
+    "purpose": "Письмо об ошибке CRM",
+    "processing": "Оригинал без ретуши и изменения содержимого"
+  },
+  {
+    "source": "2026-12-09_14-41-18.webp",
+    "file": "docs/assets/screenshots/09-landing-execution.webp",
+    "purpose": "Успешное выполнение ветки лендинга",
+    "processing": "Оригинал без ретуши и изменения содержимого"
+  },
+  {
+    "source": "2026-12-09_14-32-34.webp",
+    "file": "docs/assets/screenshots/10-quiz-execution.webp",
+    "purpose": "Успешное выполнение ветки квиза",
+    "processing": "Оригинал без ретуши и изменения содержимого"
+  }
+]
