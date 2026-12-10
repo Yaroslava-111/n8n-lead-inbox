@@ -1,6 +1,0 @@
-🔔 Новый лид!
-
-👤 Имя: {{ $json.name }}
-📞 Телефон: {{ $json.phone }}
-📧 Email: {{ $json.email }}
-📍 Источник: {{ $json.source }}
